@@ -4,7 +4,7 @@ papers:
     video_mp4: "https://habit-dataset.github.io/static/videos/task_shelf-cleaning.mp4"
     video_poster: "/assets/research/habit-rollout.webp"
     video_title: "HABIT · Shelf cleaning rollout"
-    authors: "<strong>Jaehwi Song</strong>, Suchae Jeong, Byeongguk Jeon, Sungdong Kim, Minjoon Seo, Hyungmok Son, Kimin Lee"
+    authors: "<strong>Jaehwi Song</strong>, Suchae Jeong, Byeongguk Jeon, Sungdong Kim, Hyungmok Son, Kimin Lee"
     venue: "NeurIPS, Evaluations & Datasets Track, 2026 · Oral presentation (15/3757 = 0.4%)"
     venue_short: "NeurIPS"
     venue_track: "Evaluations & Datasets Track"
