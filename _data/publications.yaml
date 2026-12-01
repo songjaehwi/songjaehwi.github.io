@@ -1,6 +1,7 @@
 papers:
   - title: "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions"
     short_name: "Semi-Supervised Inverse Dynamics Models"
+    description: "Turning unlabeled human videos into robot action data through semi-supervised inverse dynamics learning."
     authors: "Junsung Park, <strong>Jaehwi Song</strong>, Byeongguk Jeon, Suchae Jeong, Sungdong Kim, Minjoon Seo, Hyungmok Son, and Kimin Lee"
     venue: "Under Review"
     venue_short: "Under Review"
