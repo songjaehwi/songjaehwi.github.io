@@ -1,4 +1,19 @@
 papers:
+  - title: "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions"
+    short_name: "Semi-Supervised Inverse Dynamics Models"
+    authors: "Junsung Park, <strong>Jaehwi Song</strong>, Byeongguk Jeon, Suchae Jeong, Sungdong Kim, Minjoon Seo, Hyungmok Son, and Kimin Lee"
+    venue: "Under Review"
+    venue_short: "Under Review"
+    image: "/assets/research/ss-idm.webp"
+    image_width: 2200
+    image_height: 1073
+    image_alt: "A two-view teacher inverse dynamics model trained on robot data labels human demonstrations with pseudo-actions, which are used with robot data to train a three-view student model."
+    image_source: "https://semi-supervised-idm.github.io/assets/img/overview.webp"
+    paper_pdf: ""
+    paper_pending: true
+    website: "https://semi-supervised-idm.github.io/"
+    selected: y
+
   - title: "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation"
     short_name: "HABIT"
     video_mp4: "https://habit-dataset.github.io/static/videos/task_shelf-cleaning.mp4"

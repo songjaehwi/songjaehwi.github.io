@@ -1,5 +1,7 @@
 # Research figures
 
+- `ss-idm.webp`: original overview figure from https://semi-supervised-idm.github.io/assets/img/overview.webp, displayed beside the Semi-Supervised Inverse Dynamics Models publication.
+
 ## Inline videos
 
 - HABIT: https://habit-dataset.github.io/static/videos/task_shelf-cleaning.mp4, linked from https://habit-dataset.github.io/. `habit-rollout.webp` is a 720px-wide poster frame at 2 seconds. The video streams from the project website.

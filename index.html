@@ -57,16 +57,18 @@ title: Home
       </a>
       {% endif %}
       <div class="paper-copy">
-        <div class="paper-meta"><span>{{ paper.venue_short }} {{ paper.year }}{% if paper.venue_track %} · {{ paper.venue_track }}{% endif %}</span>{% if paper.award %}<span class="paper-award">{{ paper.award }}</span>{% endif %}</div>
+        <div class="paper-meta"><span>{{ paper.venue_short }}{% if paper.year %} {{ paper.year }}{% endif %}{% if paper.venue_track %} · {{ paper.venue_track }}{% endif %}</span>{% if paper.award %}<span class="paper-award">{{ paper.award }}</span>{% endif %}</div>
         <h3>{{ paper.title }}</h3>
         <p class="paper-authors">{{ paper.authors }}</p>
         {% if paper.authors contains '*' %}<p class="contribution-note">* Equal contribution</p>{% endif %}
         {% if paper.description %}<p class="paper-description">{{ paper.description }}</p>{% endif %}
         <div class="paper-links">
-          {% if paper.paper_pdf %}
+          {% if paper.paper_pdf and paper.paper_pdf != '' %}
             {% assign paper_url = paper.paper_pdf %}
             {% unless paper_url contains '://' %}{% assign paper_url = paper_url | relative_url %}{% endunless %}
             <a href="{{ paper_url }}" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+          {% elsif paper.paper_pending %}
+            <button class="paper-pending" type="button" disabled aria-label="Paper — link not yet available">Paper</button>
           {% endif %}
           {% if paper.website %}<a href="{{ paper.website }}" target="_blank" rel="noopener noreferrer">Project ↗</a>{% endif %}
           {% if paper.code %}<a href="{{ paper.code }}" target="_blank" rel="noopener noreferrer">Code ↗</a>{% endif %}

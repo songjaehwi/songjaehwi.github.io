@@ -74,6 +74,7 @@ h2 { font: 500 27px/1.4 var(--heading); letter-spacing: -.035em; }
 .paper-authors strong { font-weight: 500; color: var(--ink); text-decoration: underline; text-decoration-color: #bbc7b5; text-underline-offset: 3px; }
 .paper-description { font-size: 13.5px; line-height: 1.75; color: var(--muted); margin-top: 9px; }
 .paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 19px; margin-top: 11px; font-size: 13px; }
+.paper-pending { padding: 0; border: 0; background: transparent; color: var(--muted); font: inherit; cursor: default; }
 .contribution-note { color: var(--green); font-size: 13px; font-weight: 500; margin-top: 5px; }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
 .project { padding-block: 17px; }
