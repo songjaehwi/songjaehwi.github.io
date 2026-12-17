@@ -57,7 +57,11 @@ title: Home
       </a>
       {% endif %}
       <div class="paper-copy">
-        <div class="paper-meta"><span>{{ paper.venue_short }}{% if paper.year %} {{ paper.year }}{% endif %}{% if paper.venue_track %} · {{ paper.venue_track }}{% endif %}</span>{% if paper.award %}<span class="paper-award">{{ paper.award }}</span>{% endif %}</div>
+        <div class="paper-meta">
+          <span>{{ paper.venue_short }}{% if paper.year %} {{ paper.year }}{% endif %}{% if paper.venue_track %} · {{ paper.venue_track }}{% endif %}</span>
+          {% if paper.presentation %}<span class="paper-award">{{ paper.presentation }}</span>{% endif %}
+          {% if paper.award %}<span class="paper-award paper-award-highlight"><span aria-hidden="true">🏆</span> {{ paper.award }}</span>{% endif %}
+        </div>
         <h3>{{ paper.title }}</h3>
         <p class="paper-authors">{{ paper.authors }}</p>
         {% if paper.authors contains '*' %}<p class="contribution-note">* Equal contribution</p>{% endif %}
@@ -111,7 +115,8 @@ title: Home
       {% endfor %}
       <section class="honors" id="honors" aria-labelledby="honors-title">
         <h3 class="minor-heading" id="honors-title">Honors &amp; awards</h3>
-        <p><strong>CVPR 2026 Compute Transparency Champion Award</strong><br>Jun. 2026</p>
+        <p><strong>Best Paper Runners-up Award</strong><br>NeurIPS 2026 · Evaluations &amp; Datasets Track<br>Dec. 2026</p>
+        <p><strong>Compute Transparency Champion Award</strong><br>CVPR 2026<br>Jun. 2026</p>
         <p><strong>Graduate Excellence Award (Dept. Representative)</strong><br>Hanyang University · Feb. 2026</p>
         <p><strong>Excellence Award · 2nd place</strong><br>LG Electronics × Hanyang University IC-PBL Project<br>Dec. 2024</p>
         <p><strong>Academic Scholarship</strong><br>Hanyang University<br>Fall 2024 · Fall 2021 · Spring 2021 · Fall 2020</p>

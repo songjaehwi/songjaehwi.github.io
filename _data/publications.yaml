@@ -25,7 +25,8 @@ papers:
     venue_short: "NeurIPS"
     venue_track: "Evaluations & Datasets Track"
     year: 2026
-    award: "Oral · Top 0.4%"
+    presentation: "Oral · Top 0.4%"
+    award: "Best Paper Runners-up Award"
     description: "Learning to collaborate, work alongside people, and respond to human guidance in a shared workspace."
     image: "/assets/research/habit.webp"
     image_width: 1200
